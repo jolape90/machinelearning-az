@@ -11,8 +11,10 @@ import matplotlib.pyplot as plt  # Para visualización de datos (aunque no se us
 import pandas as pd  # Para manipulación y análisis de datos
 
 # Importar el dataset
-# Asegúrate de que 'Data.csv' esté en el mismo directorio o proporciona la ruta completa.
-dataset = pd.read_csv('Data.csv')
+# Lee el archivo 'Data.csv' que está en el mismo directorio que este script
+import os
+csv_path = os.path.join(os.path.dirname(__file__), 'Data.csv')
+dataset = pd.read_csv(csv_path)
 
 # Verificar si hay valores nulos en el dataset
 if dataset.isnull().values.any():

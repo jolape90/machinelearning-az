@@ -10,3 +10,8 @@ conda create -n cursoMLpy35 python=3.5 numpy matplotlib pandas
 ```bash
 conda create -n cursoMLpy3_13 python=3.13 numpy matplotlib pandas ipykernel
 ```
+
+```bash
+conda activate cursoMLpy3_13
+conda install scikit-learn
+```

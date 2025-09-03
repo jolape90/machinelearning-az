@@ -14,8 +14,11 @@ import matplotlib.pyplot as plt  # Para visualización de datos (opcional)
 import pandas as pd  # Para manipulación y análisis de datos
 
 # Importar el dataset
-# Asegúrate de que el archivo 'Data.csv' esté en el mismo directorio o proporciona la ruta completa.
-dataset = pd.read_csv('Data.csv')
+# Lee el archivo 'Data.csv' que está en el mismo directorio que este script
+import os
+csv_path = os.path.join(os.path.dirname(__file__), 'Data.csv')
+dataset = pd.read_csv(csv_path)
+
 X = dataset.iloc[:, :-1].values  # Seleccionamos todas las columnas excepto la última como variables independientes
 y = dataset.iloc[:, -1].values  # Seleccionamos la última columna como la variable dependiente (objetivo)
 print("Datos originales de X:")
