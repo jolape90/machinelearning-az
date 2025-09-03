@@ -15,7 +15,11 @@ import pandas as pd  # Para manipulación y análisis de datos
 
 # Importar el dataset
 # Asegúrate de que 'Salary_Data.csv' esté en el mismo directorio o proporciona la ruta completa.
-dataset = pd.read_csv('Salary_Data.csv')
+# Lee el archivo 'Data.csv' que está en el mismo directorio que este script
+import os
+csv_path = os.path.join(os.path.dirname(__file__), 'Salary_Data.csv')
+dataset = pd.read_csv(csv_path)
+
 X = dataset.iloc[:, :-1].values  # Variable independiente (años de experiencia)
 y = dataset.iloc[:, -1].values  # Variable dependiente (salario)
 
